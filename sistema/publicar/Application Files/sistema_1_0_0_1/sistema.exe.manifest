@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="sistema.exe" version="1.0.0.1" publicKeyToken="7ecc0d24e150eddf" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="sistema" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="sistema.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          Opciones del manifiesto de Control de cuentas de usuario
+          Si desea cambiar el nivel de Control de cuentas de usuario de Windows, reemplace el 
+          nodo requestedExecutionLevel por alguno de los siguientes.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         Si desea usar la virtualización de archivos y del Registro para la 
+         compatibilidad con versiones anteriores, elimine el nodo requestedExecutionLevel.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Google.Protobuf" version="3.5.1.0" publicKeyToken="A7D26565BAC4D604" language="neutral" processorArchitecture="msil" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.VisualBasic.PowerPacks.Vs" version="10.0.0.0" publicKeyToken="B03F5F7F11D50A3A" language="neutral" processorArchitecture="msil" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="MySql.Data" version="8.0.11.0" publicKeyToken="C5687FC88969C44D" language="neutral" processorArchitecture="msil" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="es\Microsoft.VisualBasic.PowerPacks.Vs.resources.dll" size="65128">
+      <assemblyIdentity name="Microsoft.VisualBasic.PowerPacks.Vs.resources" version="10.0.0.0" publicKeyToken="B03F5F7F11D50A3A" language="es" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>QjXo/oxJjWPp0n/EL8Jjl6a068+OXkSoZPUSenNf+Hk=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="sistema.exe" size="71680">
+      <assemblyIdentity name="sistema" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>+vlg1PyccSCHS6L3bUD8v50ZXATK9mCpiHvRKe3NKc0=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="sistema.exe.config" size="169">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>h2yy41XHCsPYnxq4AZ/l8gePxoW9T1j+H1/k83hpSQM=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=NAHIAPC\nahia" issuerKeyHash="a472f25fba825df03990d8ebbdafb68cd3e212c6" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>Zkm7NUrZbS49U1R5N6P8XjCSD3KC4SylypRkhkZOE94=</DigestValue></Reference></SignedInfo><SignatureValue>lz/FS74RKzeprHveKXxstwx6bMpwc3YAFQgJJpIyYUF+voq+PW9KNsmUYEwnirReBMojTY+p4ilVDe8fRxwjBQGWhEv6899YLCJVImH3TARZPh9lQpGg3nX4wuy58pZyVHPQSYZjvlmEkA9vLaDC2ChWpkbCgdlkJIHIoDuRD5k=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>1JAiwjJjVfqAisg3KneZdA3sJhGhGnO90Lxm/xSPiDHTwAclkax8bO1p4FJGZzNRSd1SW/CX4YAE1SEE05es81nMaVJoezRw/XcwMWOXn/2cxdma7CmLy5lLZ9ak+W5gZikWxARU9D0gq6Pp2x5iw2Lzfu/IserJJ/tHdK0A37E=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="de134e46866494caa52ce182720f92305efca3377954533d2e6dd94a35bb4966" Description="" Url=""><as:assemblyIdentity name="sistema.exe" version="1.0.0.1" publicKeyToken="7ecc0d24e150eddf" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=NAHIAPC\nahia</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>zCph13kKdQzy55ZcPoAZLfZIa1mg4oWSxaW0bjwfa0s=</DigestValue></Reference></SignedInfo><SignatureValue>eZbvzX4/xFryu4SrjOMb4oocluY+XBPiaO9zHDmEuSBYY9Pvvi8sdRdoKn0bXX4mg+iDML1kj9wzH7r0S+TsZSKOF+NLCJ5Wn0uw37NsTv23WnbI0x2p8TGG3VhwhX3k/wSKBRkcwcFvBazdkWhn/icn5XSIqvExmkBp1ZqpCek=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>1JAiwjJjVfqAisg3KneZdA3sJhGhGnO90Lxm/xSPiDHTwAclkax8bO1p4FJGZzNRSd1SW/CX4YAE1SEE05es81nMaVJoezRw/XcwMWOXn/2cxdma7CmLy5lLZ9ak+W5gZikWxARU9D0gq6Pp2x5iw2Lzfu/IserJJ/tHdK0A37E=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIBzTCCATagAwIBAgIQRxZ2+4nt1phNu7rNsqC9dzANBgkqhkiG9w0BAQsFADAlMSMwIQYDVQQDHhoATgBBAEgASQBBAFAAQwBcAG4AYQBoAGkAYTAeFw0yNTExMTkwMTA4MjFaFw0yNjExMTkwNzA4MjFaMCUxIzAhBgNVBAMeGgBOAEEASABJAEEAUABDAFwAbgBhAGgAaQBhMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDUkCLCMmNV+oCKyDcqd5l0DewmEaEac73QvGb/FI+IMdPAByWRrHxs7WngUkZnM1FJ3VJb8JfhgATVIQTTl6zzWcxpUmh7NHD9dzAxY5ef/ZzF2ZrsKYvLmUtn1qT5bmBmKRbEBFT0PSCro+nbHmLDYvN+78ix6skn+0d0rQDfsQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBAMHLgmTBaOHgw2gMIb6+UEyIBn4YGCDj+qL2sHu8psODidYD1HTOdDMxQ99W7mbDMSDizi3uniSvsaYD5OM+trk5ClB6qIcKXKNSk4/7aE5bWJu+mFvnb5zuG0uyHJ34MQNRFHDnO2ZF6fFJPywfAZUwBnDL3vtL3tT4uIBonuQ9</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

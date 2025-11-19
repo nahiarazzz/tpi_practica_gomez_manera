@@ -1,0 +1,17 @@
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\bin\Debug\sistema.exe.config
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\bin\Debug\sistema.exe.manifest
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\bin\Debug\sistema.application
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\bin\Debug\sistema.exe
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\bin\Debug\sistema.pdb
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.FormClientes.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.FormHome.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.FormProductos.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.FormTicket.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.FormVentas.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.capa_presentacion.inicio.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.Properties.Resources.resources
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.csproj.GenerateResource.Cache
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.exe.manifest
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.application
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.exe
+C:\Users\nahia\documents\visual studio 2012\Projects\sistema\sistema\obj\Debug\sistema.pdb
